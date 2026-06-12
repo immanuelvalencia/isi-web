@@ -18,7 +18,8 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Intelligent Systems Innovation home">
+      <a class="brand" href="index.html#top" aria-label="Intelligent Systems Innovation home">
+        <img class="brand-logo" src="assets/logo.png" alt="" />
         <span class="brand-mark" aria-hidden="true">
           <span class="logo-node node-one"></span>
           <span class="logo-node node-two"></span>
@@ -40,13 +41,154 @@
       </button>
 
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="#top">Home</a>
-        <a href="#solutions">Solutions</a>
-        <a href="#projects">Projects</a>
-        <a href="#news">News</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact Us</a>
+        <a class="nav-link" href="index.html#top">Home</a>
+        <a class="nav-link" href="#solutions" data-menu="solutions">Solutions</a>
+        <a class="nav-link" href="#projects" data-menu="projects">Projects</a>
+        <a class="nav-link" href="#news" data-menu="news">News</a>
+        <a class="nav-link" href="#company" data-menu="company">Company</a>
+        <a class="nav-link" href="contact.html">Contact Us</a>
       </nav>
+
+      <div class="mega-menu" aria-label="Expanded navigation">
+        <div class="mega-panel" data-panel="solutions">
+          <aside class="mega-side" aria-label="Solutions categories">
+            <button class="active" type="button" data-solution-tab="products">Products</button>
+            <button type="button" data-solution-tab="services">Services</button>
+          </aside>
+          <div class="mega-content">
+            <div class="solution-view is-active" data-solution-view="products">
+              <div class="mega-heading-row">
+                <div>
+                  <h2>Products</h2>
+                  <p class="mega-intro">
+                    Product solutions for understanding road movement, foot traffic, and violations.
+                  </p>
+                </div>
+                <a class="button secondary mega-action" href="products.html">Learn More</a>
+              </div>
+              <div class="mega-links">
+                <a href="products.html">
+                  <strong>Road Traffic Analytics</strong>
+                  <span>Vehicle classification technology for understanding road movement and traffic patterns.</span>
+                </a>
+                <a href="products.html">
+                  <strong>Foot Traffic Analytics</strong>
+                  <span>People counting technology for measuring pedestrian activity and public-space flow.</span>
+                </a>
+                <a href="products.html">
+                  <strong>Traffic Violations Detection</strong>
+                  <span>License plate recognition technology for detecting and reviewing traffic violations.</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="solution-view" data-solution-view="services">
+              <div class="mega-heading-row">
+                <div>
+                  <h2>Services</h2>
+                  <p class="mega-intro">
+                    Expert services for learning, planning, and applying intelligent mobility systems.
+                  </p>
+                </div>
+                <a class="button secondary mega-action" href="services.html">Learn More</a>
+              </div>
+              <div class="mega-links">
+                <a href="services.html">
+                  <strong>Consulting</strong>
+                  <span>Advisory support for mobility intelligence strategy, deployment, and data use.</span>
+                </a>
+                <a href="services.html">
+                  <strong>Seminars</strong>
+                  <span>Focused sessions on AI mobility intelligence, city safety, and traffic analytics.</span>
+                </a>
+                <a href="services.html">
+                  <strong>Workshops</strong>
+                  <span>Hands-on programs for teams exploring AI-powered mobility and safety systems.</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mega-panel" data-panel="projects">
+          <aside class="mega-side" aria-label="Projects categories">
+            <a class="active" href="#projects">Smart Intersections</a>
+            <a href="#projects">Urban Corridors</a>
+            <a href="#projects">Public Safety</a>
+            <a href="#projects">Pilot Programs</a>
+            <a href="#projects">City Partnerships</a>
+          </aside>
+          <div class="mega-content">
+            <h2>Projects</h2>
+            <div class="mega-links">
+              <a href="#projects">
+                <strong>Smart Intersection Monitoring</strong>
+                <span>Analyze vehicle, pedestrian, and cyclist activity at high-priority junctions.</span>
+              </a>
+              <a href="#projects">
+                <strong>Safety Intelligence Pilots</strong>
+                <span>Test AI-assisted safety workflows with measured, human-reviewed outcomes.</span>
+              </a>
+              <a href="#projects">
+                <strong>Urban Mobility Dashboards</strong>
+                <span>Give planning teams clear reporting for infrastructure and policy decisions.</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mega-panel" data-panel="news">
+          <aside class="mega-side" aria-label="News categories">
+            <a class="active" href="#news">Company Updates</a>
+            <a href="#news">Mobility Insights</a>
+            <a href="#news">Technology Notes</a>
+            <a href="#news">Research</a>
+          </aside>
+          <div class="mega-content">
+            <h2>News</h2>
+            <div class="mega-links">
+              <a href="#news">
+                <strong>Latest Company Updates</strong>
+                <span>Follow new milestones, partnerships, and deployment announcements.</span>
+              </a>
+              <a href="#news">
+                <strong>Mobility Intelligence Insights</strong>
+                <span>Read about safer transportation, urban data, and AI-enabled operations.</span>
+              </a>
+              <a href="#news">
+                <strong>Human-Centric AI Notes</strong>
+                <span>Explore how safety systems can remain explainable, useful, and accountable.</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mega-panel" data-panel="company">
+          <aside class="mega-side" aria-label="Company categories">
+            <a class="active" href="#company">Overview</a>
+            <a href="#company">Mission</a>
+            <a href="#company">Technology</a>
+            <a href="#company">Approach</a>
+          </aside>
+          <div class="mega-content">
+            <h2>Company</h2>
+            <div class="mega-links">
+              <a href="#company">
+                <strong>Our Mission</strong>
+                <span>Build intelligent mobility systems that help cities become safer and more responsive.</span>
+              </a>
+              <a href="#company">
+                <strong>Our Approach</strong>
+                <span>Combine AI, transportation knowledge, and human-centered design.</span>
+              </a>
+              <a href="#company">
+                <strong>Our Focus</strong>
+                <span>Support real city operations with practical tools and reliable data.</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
     </header>
 
     <main id="top">
@@ -59,7 +201,7 @@
             intelligence and human-centric safety systems.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="#contact">Contact Us</a>
+            <a class="button primary" href="contact.html">Contact Us</a>
             <a class="button secondary" href="#solutions">Explore Solutions</a>
           </div>
         </div>
@@ -91,20 +233,21 @@
         <div class="cards">
           <article class="card">
             <span class="card-icon">01</span>
-            <h3>Mobility Intelligence</h3>
-            <p>Analyze traffic movement, congestion patterns, and street-level activity in real time.</p>
+            <h3>Road Traffic Analytics</h3>
+            <p>Use vehicle classification technology to understand traffic movement and road behavior.</p>
           </article>
           <article class="card">
             <span class="card-icon">02</span>
-            <h3>Safety Detection</h3>
-            <p>Support faster response with AI-assisted alerts for risky road and public-space events.</p>
+            <h3>Foot Traffic Analytics</h3>
+            <p>Use people counting technology to measure pedestrian activity and public-space flow.</p>
           </article>
           <article class="card">
             <span class="card-icon">03</span>
-            <h3>City Decision Support</h3>
-            <p>Turn complex mobility data into dashboards for planning, policy, and operations teams.</p>
+            <h3>Traffic Violations Detection</h3>
+            <p>Use license plate recognition technology to detect and review traffic violations.</p>
           </article>
         </div>
+        <a class="button secondary section-action" href="products.html">Learn More</a>
       </section>
 
       <section class="split-section" id="projects">
@@ -152,9 +295,9 @@
         </div>
       </section>
 
-      <section class="section about-section" id="about">
+      <section class="section about-section" id="company">
         <div class="section-heading">
-          <p class="eyebrow">About</p>
+          <p class="eyebrow">Company</p>
           <h2>We design intelligent systems that help cities move safely.</h2>
         </div>
         <div class="about-content">

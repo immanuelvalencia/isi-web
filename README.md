@@ -1,51 +1,77 @@
 # ISI Company Website
 
-A simple green-and-white company website that can be deployed directly to Vercel.
+A green-and-white Next.js company website for Intelligent Systems Innovation, ready to deploy on Vercel.
 
 ## What to install
 
 1. Install Visual Studio Code: https://code.visualstudio.com/
-2. Install the VS Code extension named **Live Server** by Ritwick Dey.
-3. Optional for Vercel command-line deploys: install Node.js LTS from https://nodejs.org/
-4. Optional after Node.js is installed: install the Vercel CLI with:
+2. Install Node.js LTS or newer: https://nodejs.org/
+3. Open this folder in VS Code.
+
+PowerShell may block the `npm` shortcut on Windows. If that happens, use `npm.cmd` in the commands below.
+
+## Install dependencies
 
 ```powershell
-npm install -g vercel
+npm.cmd install
 ```
 
-## Run locally in VS Code
+## Run locally
 
-1. Open this folder in VS Code.
-2. Right-click `index.html`.
-3. Click **Open with Live Server**.
+```powershell
+npm.cmd run dev
+```
+
+Then open:
+
+```text
+http://localhost:3000
+```
+
+## Stop the server
+
+In the terminal running Next.js, press:
+
+```text
+Ctrl + C
+```
+
+## Project structure
+
+```text
+app/
+  components/
+    Header.js
+    Footer.js
+    ContactForm.js
+  contact/page.js
+  products/page.js
+  services/page.js
+  page.js
+public/
+  assets/logo.png
+```
+
+The navigation lives in `app/components/Header.js`, so you only edit it in one place.
 
 ## Deploy to Vercel
 
-### Easiest option
-
-1. Create a GitHub repository.
-2. Upload or push these files.
-3. Go to https://vercel.com/new.
-4. Import the GitHub repository.
+1. Push this project to GitHub.
+2. Go to https://vercel.com/new.
+3. Import the repository.
+4. Vercel should detect **Next.js** automatically.
 5. Deploy with the default settings.
 
-### CLI option
+Typical Vercel settings:
 
-After installing Node.js and Vercel CLI:
-
-```powershell
-vercel
-```
-
-For production:
-
-```powershell
-vercel --prod
+```text
+Framework Preset: Next.js
+Build Command: npm run build
+Output Directory: .next
 ```
 
 ## Customize before publishing
 
-- Replace `ISI` with your real company name.
-- Replace the sample email and phone number in `index.html`.
-- Edit the services and about text.
-- Connect the contact form to Formspree, Vercel Functions, or another email service.
+- Replace the sample email and phone number.
+- Replace the contact form alert with Formspree, Vercel Functions, or another email tool.
+- Keep your logo at `public/assets/logo.png`.
